@@ -1,0 +1,8 @@
+{
+  "name": "RastroCarga Pro",
+  "description": "Enterprise-grade multi-tenant delivery tracking SaaS with real-time GPS monitoring, geofencing, and proof of delivery.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
